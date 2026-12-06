@@ -101,37 +101,42 @@ The results change with the angle and the lighting, so the count is not always e
 - The dataset classes are quality-inspection labels (normal, faulty, damaged, empty, pill), not tablet and capsule types. The counter currently counts every detected class, so the wrong-pill rule only works for these classes.
 - Next I want to take my own photos with the Jetson webcam, label them in Roboflow and fine-tune the model again.
 - I also still need to run the frontend on the Jetson and test 20 piles with known counts (exact-count rate and mean absolute error).
-## Project 2: PillCount-Rx (prescription instruction parsing + dose verification)
+## Project 2: PillCount-Rx (prescription instruction parsing and dose verification)
 
-Adds a new rule on top of Rules 1-3:
+For Project 2 I added NLP on top of the counter. The app reads a prescription instruction such as "Take 1 tablet twice daily after meals", turns it into a dose schedule, and checks that the pills on the tray match the dose for a chosen time of day. This is a new Rule 4 (dose match) next to the three existing rules.
 
-- **Rule 4 (dose match):** the pill count from YOLOv8n must equal the dose for the selected time of day.
-- `backend/sig_parser.py` parses instructions such as "Take 1 tablet twice daily after meals" into
-  `{dose_qty, slots, meal, duration_days}`. Two extractors share one normalization layer:
-  a regex/lexicon baseline (`method="rule"`) and a fine-tuned spaCy NER model (`method="ner"`).
+### What is new
+
+- `backend/sig_parser.py` parses the instruction into `dose_qty`, `slots`, `meal` and `duration_days`. Two extractors share one normalization step: a rule-based parser (regex and a lexicon of sig abbreviations such as BID and QHS) and a spaCy NER model.
 - `backend/dose_verifier.py` builds the daily schedule and applies Rule 4.
-- `backend/run_dose_check.py` is the end-to-end CLI (YOLO count + instruction -> pass/fail).
-- `backend/sig_data.py` generates the labelled instruction set; `backend/train_sig_ner.py` trains and evaluates.
+- `backend/run_dose_check.py` runs the whole check: YOLO count plus instruction gives pass or fail.
+- `backend/sig_data.py` generates the labelled instructions and `backend/train_sig_ner.py` trains and evaluates the NER model.
+- `models/sig_ner/` is the trained NER model, `data/` holds the instruction datasets and `results/sig_eval.json` holds the evaluation.
 
-### Run (inside the Jetson container nvcr.io/nvidia/l4t-ml:r36.2.0-py3)
-```bash
-pip install -r requirements_project2.txt
-python backend/train_sig_ner.py                 # trains models/sig_ner, writes results/sig_eval.json
-python backend/sig_parser.py "Take 2 tabs PO BID for 7 days" --method ner
-python backend/run_dose_check.py --sig "Take 1 tablet twice daily after meals" \
-    --slot morning --image samples/tray.jpg --weights models/best.pt --method ner
-```
+### Results
 
-### Evaluation
-`results/sig_eval.json` reports field-level and exact-match accuracy for the rule baseline vs the NER model
-on a synthetic test split (300) and a hand-written test set (28, including typos).
+The NER model was trained on 1,500 generated instructions with abbreviations, word-order changes and typos. Exact-match accuracy of the full schedule:
+
+| Test set | Rule parser | NER model |
+| --- | --- | --- |
+| Hand-written, 28 instructions | 89.3% | 96.4% |
+| Generated, 300 instructions | 91.0% | 99.7% |
+
+The generated test set uses the same templates as the training data, so the hand-written set is the more realistic estimate.
+
+### Running it on the Jetson
+
+Start the container from the Project 1 section, then:
+
+    source scripts/setup_rx.sh
+    python3 backend/sig_parser.py "Take 2 tabs PO BID for 7 days" --method rule
+    python3 backend/run_dose_check.py --sig "Take 1 tablet twice daily after meals" \
+        --slot morning --image outputs/webcam_test.jpg --weights models/best.pt --method rule
+
+On `outputs/webcam_test.jpg` the detector found 2 pills where the morning dose expects 1, so Rule 4 returns "FAIL: 2 pill(s) detected, 1 expected for morning (1 too many)". The annotated image is `results/annotated_webcam_test.jpg`.
+
+I trained the NER model on my MacBook (`python3 backend/train_sig_ner.py`). On the Jetson it parses correctly with `sig_parser.py --method ner`, but running it together with the detector crashes in spaCy's ARM math library, so I use `--method rule` there. On the MacBook both methods work, for example `python3 backend/run_dose_check.py --sig "Take 1 tablet BID" --slot morning --count 1 --method ner`.
 
 ### Limitations
-Course prototype, not a clinical tool. English sig formats only; PRN ("as needed") and tapering schedules
-are not supported; the synthetic test split shares templates with training data, so the hand-written set
-is the more realistic estimate.
 
-### Jetson test notes (Project 2)
-- Inside the container run `source scripts/setup_rx.sh` first (installs spaCy and ultralytics, pins numpy 1.26.1).
-- Verified on Jetson: `run_dose_check.py --method rule` with YOLO detection (see `results/annotated_webcam_test.jpg`).
-- The spaCy NER model was trained and evaluated on a MacBook (`results/sig_eval.json`). `--method ner` also runs with `sig_parser.py` on the Jetson, but combining it with the detector script segfaults in spaCy's ARM math library, so `--method rule` is used on the Jetson.
+This is a course prototype, not a clinical tool. It handles English sig formats only. "As needed" (PRN) and tapering schedules are not supported, and it does not identify specific drugs.
