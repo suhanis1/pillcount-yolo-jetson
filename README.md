@@ -130,3 +130,8 @@ on a synthetic test split (300) and a hand-written test set (28, including typos
 Course prototype, not a clinical tool. English sig formats only; PRN ("as needed") and tapering schedules
 are not supported; the synthetic test split shares templates with training data, so the hand-written set
 is the more realistic estimate.
+
+### Jetson test notes (Project 2)
+- Inside the container run `source scripts/setup_rx.sh` first (installs spaCy and ultralytics, pins numpy 1.26.1).
+- Verified on Jetson: `run_dose_check.py --method rule` with YOLO detection (see `results/annotated_webcam_test.jpg`).
+- The spaCy NER model was trained and evaluated on a MacBook (`results/sig_eval.json`). `--method ner` also runs with `sig_parser.py` on the Jetson, but combining it with the detector script segfaults in spaCy's ARM math library, so `--method rule` is used on the Jetson.
