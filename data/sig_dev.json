@@ -1,0 +1,5765 @@
+[
+ {
+  "text": "Take one tablet TID",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    19,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 1/2 tablet every evening and QHS after meals",
+  "entities": [
+   [
+    10,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    34,
+    "TIME"
+   ],
+   [
+    39,
+    42,
+    "TIME"
+   ],
+   [
+    43,
+    54,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take two capsules PO BID before food",
+  "entities": [
+   [
+    10,
+    22,
+    "QTY"
+   ],
+   [
+    26,
+    29,
+    "FREQ"
+   ],
+   [
+    30,
+    41,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 1/2 tablet every evening",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    29,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 2 capsules every day every evening",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    25,
+    "FREQ"
+   ],
+   [
+    26,
+    39,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 1/2 tablet by mouth every 8 hours on an empty stomach for 10 days",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    25,
+    38,
+    "FREQ"
+   ],
+   [
+    39,
+    58,
+    "MEAL"
+   ],
+   [
+    59,
+    70,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Take 3 tabs PO every day x 10 days",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    15,
+    24,
+    "FREQ"
+   ],
+   [
+    25,
+    34,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "2 tabs PO 4 times a day for a week",
+  "entities": [
+   [
+    0,
+    6,
+    "QTY"
+   ],
+   [
+    10,
+    23,
+    "FREQ"
+   ],
+   [
+    24,
+    34,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take one tablet orally TID ater food",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    23,
+    26,
+    "FREQ"
+   ],
+   [
+    27,
+    36,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take one capsule TID x 3 days",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    20,
+    "FREQ"
+   ],
+   [
+    21,
+    29,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 3
+  }
+ },
+ {
+  "text": "Take half a tablet orally in the mrning",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    26,
+    39,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth three tablets once daily at lunchtime after food x 5 days",
+  "entities": [
+   [
+    14,
+    27,
+    "QTY"
+   ],
+   [
+    28,
+    38,
+    "FREQ"
+   ],
+   [
+    39,
+    51,
+    "TIME"
+   ],
+   [
+    52,
+    62,
+    "MEAL"
+   ],
+   [
+    63,
+    71,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon"
+   ],
+   "meal": "after",
+   "duration_days": 5
+  }
+ },
+ {
+  "text": "Take two tablets three times daily",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    34,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow hlaf tablet twice daily after meals",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    31,
+    "FREQ"
+   ],
+   [
+    32,
+    43,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 tabets QD every evening after dinner",
+  "entities": [
+   [
+    5,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    16,
+    "FREQ"
+   ],
+   [
+    17,
+    30,
+    "TIME"
+   ],
+   [
+    31,
+    43,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half tablet PO at lunchtime and every evening x 14 days on an empty stomach",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    20,
+    32,
+    "TIME"
+   ],
+   [
+    37,
+    50,
+    "TIME"
+   ],
+   [
+    51,
+    60,
+    "DUR"
+   ],
+   [
+    61,
+    80,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take half a tablet QD at lunchtime for 3 days",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    21,
+    "FREQ"
+   ],
+   [
+    22,
+    34,
+    "TIME"
+   ],
+   [
+    35,
+    45,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": 3
+  }
+ },
+ {
+  "text": "Take 2 capsules orally before bed with breakfast",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    23,
+    33,
+    "TIME"
+   ],
+   [
+    34,
+    48,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth half a tablet four times daily",
+  "entities": [
+   [
+    14,
+    27,
+    "QTY"
+   ],
+   [
+    28,
+    44,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth three tablets QD every night after dinner",
+  "entities": [
+   [
+    14,
+    27,
+    "QTY"
+   ],
+   [
+    28,
+    30,
+    "FREQ"
+   ],
+   [
+    31,
+    42,
+    "TIME"
+   ],
+   [
+    43,
+    55,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE ONE TABLET AT NOON AND AT BEDTIME",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    23,
+    "TIME"
+   ],
+   [
+    28,
+    38,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow half a tabet at night for 2 weeks",
+  "entities": [
+   [
+    8,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    29,
+    "TIME"
+   ],
+   [
+    30,
+    41,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take 1/2 tablet by mouth at midday and at bedtime",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    25,
+    34,
+    "TIME"
+   ],
+   [
+    39,
+    49,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half tablet QD every vening",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    19,
+    "FREQ"
+   ],
+   [
+    20,
+    32,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take one capsule once a day in the morning for one week",
+  "entities": [
+   [
+    10,
+    21,
+    "QTY"
+   ],
+   [
+    22,
+    32,
+    "FREQ"
+   ],
+   [
+    33,
+    47,
+    "TIME"
+   ],
+   [
+    48,
+    60,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take 1/2 tablet 3 times a day",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    29,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half tablet at lunchtime and at night",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    29,
+    "TIME"
+   ],
+   [
+    34,
+    42,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "1 cap every night",
+  "entities": [
+   [
+    0,
+    5,
+    "QTY"
+   ],
+   [
+    6,
+    17,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth 2 capsules once a day",
+  "entities": [
+   [
+    14,
+    24,
+    "QTY"
+   ],
+   [
+    25,
+    35,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow half a tablet every evening and at night for 7 days",
+  "entities": [
+   [
+    8,
+    21,
+    "QTY"
+   ],
+   [
+    22,
+    35,
+    "TIME"
+   ],
+   [
+    40,
+    48,
+    "TIME"
+   ],
+   [
+    49,
+    59,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Swallow 1 capsule every evening",
+  "entities": [
+   [
+    8,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    31,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 1/2 ablet daily with food",
+  "entities": [
+   [
+    4,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    19,
+    "FREQ"
+   ],
+   [
+    20,
+    29,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth 2 tabs every night with dnner",
+  "entities": [
+   [
+    14,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    32,
+    "TIME"
+   ],
+   [
+    33,
+    43,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 3 tablets PO once a day in the evening after food for one week",
+  "entities": [
+   [
+    8,
+    17,
+    "QTY"
+   ],
+   [
+    21,
+    31,
+    "FREQ"
+   ],
+   [
+    32,
+    46,
+    "TIME"
+   ],
+   [
+    47,
+    57,
+    "MEAL"
+   ],
+   [
+    58,
+    70,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Swallow 3 tabs every morning with food for a week",
+  "entities": [
+   [
+    8,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    28,
+    "TIME"
+   ],
+   [
+    29,
+    38,
+    "MEAL"
+   ],
+   [
+    39,
+    49,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": "with",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take three tablets PO three times a day for 1 week on an empty stomach",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    22,
+    39,
+    "FREQ"
+   ],
+   [
+    40,
+    50,
+    "DUR"
+   ],
+   [
+    51,
+    70,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "three tablets TID with meals",
+  "entities": [
+   [
+    0,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    17,
+    "FREQ"
+   ],
+   [
+    18,
+    28,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half tablet at oon",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    23,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half tablet q8h for one week",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    20,
+    "FREQ"
+   ],
+   [
+    21,
+    33,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "TAKE 1/2 tablet each morning and every evening",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    28,
+    "TIME"
+   ],
+   [
+    33,
+    46,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "half a tablet every day at noon",
+  "entities": [
+   [
+    0,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    23,
+    "FREQ"
+   ],
+   [
+    24,
+    31,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 1/2 tablet PO at noon for two weeks with meals",
+  "entities": [
+   [
+    8,
+    18,
+    "QTY"
+   ],
+   [
+    22,
+    29,
+    "TIME"
+   ],
+   [
+    30,
+    43,
+    "DUR"
+   ],
+   [
+    44,
+    54,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon"
+   ],
+   "meal": "with",
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take half a tablet once daily after breakfast",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    29,
+    "FREQ"
+   ],
+   [
+    30,
+    45,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 1 tab QD after food",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    13,
+    "FREQ"
+   ],
+   [
+    14,
+    24,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take two capsules PO two times a day with breakfast for 7 days",
+  "entities": [
+   [
+    10,
+    22,
+    "QTY"
+   ],
+   [
+    26,
+    41,
+    "FREQ"
+   ],
+   [
+    42,
+    56,
+    "MEAL"
+   ],
+   [
+    57,
+    67,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "TAKE 1 CAP AT NOON AND BEFORE BED",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    18,
+    "TIME"
+   ],
+   [
+    23,
+    33,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "two tablets orally q12h with breakfast",
+  "entities": [
+   [
+    0,
+    11,
+    "QTY"
+   ],
+   [
+    19,
+    23,
+    "FREQ"
+   ],
+   [
+    24,
+    38,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use two capsules once a day",
+  "entities": [
+   [
+    4,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    27,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 3 tablets by mouth evry morning",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    24,
+    36,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 capsules in the evening and before bed",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    30,
+    "TIME"
+   ],
+   [
+    35,
+    45,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE three tablets at lunchtime for 3 weeks",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    31,
+    "TIME"
+   ],
+   [
+    32,
+    43,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": 21
+  }
+ },
+ {
+  "text": "Take 2 tabs once a day at lunchtime",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    22,
+    "FREQ"
+   ],
+   [
+    23,
+    35,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet by mouth q8h before food",
+  "entities": [
+   [
+    5,
+    13,
+    "QTY"
+   ],
+   [
+    23,
+    26,
+    "FREQ"
+   ],
+   [
+    27,
+    38,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 3 tabs twie a day",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    22,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use two capsules every 12 hours",
+  "entities": [
+   [
+    4,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    31,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "half a tablet each morning and at noon on an empty sotmach",
+  "entities": [
+   [
+    0,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    26,
+    "TIME"
+   ],
+   [
+    31,
+    38,
+    "TIME"
+   ],
+   [
+    39,
+    58,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow two tablets orally each morning and in the evening on an empty stomach",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    27,
+    39,
+    "TIME"
+   ],
+   [
+    44,
+    58,
+    "TIME"
+   ],
+   [
+    59,
+    78,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "3 TABS EVERY DAY EACH MORNING",
+  "entities": [
+   [
+    0,
+    6,
+    "QTY"
+   ],
+   [
+    7,
+    16,
+    "FREQ"
+   ],
+   [
+    17,
+    29,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 pills by mouth every day with meals",
+  "entities": [
+   [
+    5,
+    12,
+    "QTY"
+   ],
+   [
+    22,
+    31,
+    "FREQ"
+   ],
+   [
+    32,
+    42,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1/2 tablet by mouth at oon and every evening",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    25,
+    31,
+    "TIME"
+   ],
+   [
+    36,
+    49,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow half tablet once daily x 3 days before meals",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    30,
+    "FREQ"
+   ],
+   [
+    31,
+    39,
+    "DUR"
+   ],
+   [
+    40,
+    52,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning"
+   ],
+   "meal": "before",
+   "duration_days": 3
+  }
+ },
+ {
+  "text": "Sig: take half tablet PO once daily",
+  "entities": [
+   [
+    10,
+    21,
+    "QTY"
+   ],
+   [
+    25,
+    35,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 1 tablet at noon and every night for 10 days bfore meals",
+  "entities": [
+   [
+    8,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    24,
+    "TIME"
+   ],
+   [
+    29,
+    40,
+    "TIME"
+   ],
+   [
+    41,
+    52,
+    "DUR"
+   ],
+   [
+    53,
+    64,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": "before",
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Use a tablet two times a day before food x 7 days",
+  "entities": [
+   [
+    4,
+    12,
+    "QTY"
+   ],
+   [
+    13,
+    28,
+    "FREQ"
+   ],
+   [
+    29,
+    40,
+    "MEAL"
+   ],
+   [
+    41,
+    49,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "TAKE 2 capsules three times a day before breakfast",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    33,
+    "FREQ"
+   ],
+   [
+    34,
+    50,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "SWALLOW HALF TABLET QD IN THE EVENING BEFORE MEALS",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    22,
+    "FREQ"
+   ],
+   [
+    23,
+    37,
+    "TIME"
+   ],
+   [
+    38,
+    50,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 1 cap at midday",
+  "entities": [
+   [
+    8,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    23,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 2 capsules at bedtime",
+  "entities": [
+   [
+    4,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    25,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take a tablet each morning and before bed",
+  "entities": [
+   [
+    10,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    31,
+    "TIME"
+   ],
+   [
+    36,
+    46,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "3 tablets orally every 6 hours",
+  "entities": [
+   [
+    0,
+    9,
+    "QTY"
+   ],
+   [
+    17,
+    30,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth half atblet in the evening for two weeks",
+  "entities": [
+   [
+    14,
+    25,
+    "QTY"
+   ],
+   [
+    26,
+    40,
+    "TIME"
+   ],
+   [
+    41,
+    54,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Sig: take 2 pills each morning",
+  "entities": [
+   [
+    10,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    30,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take one capsule by mouth once daily with meals",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    26,
+    36,
+    "FREQ"
+   ],
+   [
+    37,
+    47,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 3 tablets every day before bed for 10 days",
+  "entities": [
+   [
+    4,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    23,
+    "FREQ"
+   ],
+   [
+    24,
+    34,
+    "TIME"
+   ],
+   [
+    35,
+    46,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Take by mouth two tablets each morning and at midday with food",
+  "entities": [
+   [
+    14,
+    25,
+    "QTY"
+   ],
+   [
+    26,
+    38,
+    "TIME"
+   ],
+   [
+    43,
+    52,
+    "TIME"
+   ],
+   [
+    53,
+    62,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 3 tabs PO at lunchtime and at bedtime for 10 days",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    15,
+    27,
+    "TIME"
+   ],
+   [
+    32,
+    42,
+    "TIME"
+   ],
+   [
+    43,
+    54,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Take 1/2 tablet PO QHS x 5 days",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    19,
+    22,
+    "TIME"
+   ],
+   [
+    23,
+    31,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 5
+  }
+ },
+ {
+  "text": "TAKE half a tablet by mouth 2 times a day",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    28,
+    41,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 2 capsules at noon and in the evening after food",
+  "entities": [
+   [
+    8,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    26,
+    "TIME"
+   ],
+   [
+    31,
+    45,
+    "TIME"
+   ],
+   [
+    46,
+    56,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "noon",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take three tablets 2 times a day",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    32,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use two tablets PO every morning",
+  "entities": [
+   [
+    4,
+    15,
+    "QTY"
+   ],
+   [
+    19,
+    32,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 3 tablets q8h",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    18,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tab QD every evening for 7 days",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    13,
+    "FREQ"
+   ],
+   [
+    14,
+    27,
+    "TIME"
+   ],
+   [
+    28,
+    38,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take 2 abs q8h",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    14,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half a tablet every 8 hours",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    32,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tab once a day at night",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    21,
+    "FREQ"
+   ],
+   [
+    22,
+    30,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "two tablets every morning and in the evening for two weeks",
+  "entities": [
+   [
+    0,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    25,
+    "TIME"
+   ],
+   [
+    30,
+    44,
+    "TIME"
+   ],
+   [
+    45,
+    58,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take by mouth 2 tablets once daily each morning",
+  "entities": [
+   [
+    14,
+    23,
+    "QTY"
+   ],
+   [
+    24,
+    34,
+    "FREQ"
+   ],
+   [
+    35,
+    47,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take two tablets four times a day",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    33,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half a tablet two times a day with dinner",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    34,
+    "FREQ"
+   ],
+   [
+    35,
+    46,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow two capsules every evening",
+  "entities": [
+   [
+    8,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    34,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 2 pills QHS",
+  "entities": [
+   [
+    10,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    21,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 1/2 tablet q6h for 10 days",
+  "entities": [
+   [
+    8,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    22,
+    "FREQ"
+   ],
+   [
+    23,
+    34,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Use 2 capsuels orally four times a day for two weeks",
+  "entities": [
+   [
+    4,
+    14,
+    "QTY"
+   ],
+   [
+    22,
+    38,
+    "FREQ"
+   ],
+   [
+    39,
+    52,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "a tablet every day in the evening",
+  "entities": [
+   [
+    0,
+    8,
+    "QTY"
+   ],
+   [
+    9,
+    18,
+    "FREQ"
+   ],
+   [
+    19,
+    33,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use two capsules every evening and at night on an empty stomach",
+  "entities": [
+   [
+    4,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    30,
+    "TIME"
+   ],
+   [
+    35,
+    43,
+    "TIME"
+   ],
+   [
+    44,
+    63,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE two capsules every morning with meals for 14 days",
+  "entities": [
+   [
+    5,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    31,
+    "TIME"
+   ],
+   [
+    32,
+    42,
+    "MEAL"
+   ],
+   [
+    43,
+    54,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": "with",
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Swallow one capsule orally two times a day",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    27,
+    42,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 tablets twice daily after dinner",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    26,
+    "FREQ"
+   ],
+   [
+    27,
+    39,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth 1 tablet PO in the morning and every night after meals",
+  "entities": [
+   [
+    14,
+    22,
+    "QTY"
+   ],
+   [
+    26,
+    40,
+    "TIME"
+   ],
+   [
+    45,
+    56,
+    "TIME"
+   ],
+   [
+    57,
+    68,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "bedtime"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half a tablet PO in the evening and QHS x 10 days after food",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    22,
+    36,
+    "TIME"
+   ],
+   [
+    41,
+    44,
+    "TIME"
+   ],
+   [
+    45,
+    54,
+    "DUR"
+   ],
+   [
+    55,
+    65,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": "after",
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Take 1 pill in the evening for 7 days",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    26,
+    "TIME"
+   ],
+   [
+    27,
+    37,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take three tablets two times a day after food",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    34,
+    "FREQ"
+   ],
+   [
+    35,
+    45,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 3 tabs by mouth q6h",
+  "entities": [
+   [
+    8,
+    14,
+    "QTY"
+   ],
+   [
+    24,
+    27,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 1/2 tbalet at lunchtime and in the evening",
+  "entities": [
+   [
+    10,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    33,
+    "TIME"
+   ],
+   [
+    38,
+    52,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use half tablet four times a day with dinner",
+  "entities": [
+   [
+    4,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    32,
+    "FREQ"
+   ],
+   [
+    33,
+    44,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth 1 tablet PO every morning",
+  "entities": [
+   [
+    14,
+    22,
+    "QTY"
+   ],
+   [
+    26,
+    39,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take one tablet every day QHS",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    25,
+    "FREQ"
+   ],
+   [
+    26,
+    29,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 2 tablets in the evening",
+  "entities": [
+   [
+    4,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    28,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 pills QD",
+  "entities": [
+   [
+    5,
+    12,
+    "QTY"
+   ],
+   [
+    13,
+    15,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 3 tabs orally in the morning for 14 days",
+  "entities": [
+   [
+    4,
+    10,
+    "QTY"
+   ],
+   [
+    18,
+    32,
+    "TIME"
+   ],
+   [
+    33,
+    44,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Swallow 2 tbas every morning and at midday with dinner",
+  "entities": [
+   [
+    8,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    28,
+    "TIME"
+   ],
+   [
+    33,
+    42,
+    "TIME"
+   ],
+   [
+    43,
+    54,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 1/2 tablet QID with dinner",
+  "entities": [
+   [
+    4,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    18,
+    "FREQ"
+   ],
+   [
+    19,
+    30,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 atblets at midday",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    24,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow two tablets each morning",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    32,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 2 tablets in the morning for 3 weeks",
+  "entities": [
+   [
+    8,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    32,
+    "TIME"
+   ],
+   [
+    33,
+    44,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": 21
+  }
+ },
+ {
+  "text": "TAKE 1 tablet at noon and before bed",
+  "entities": [
+   [
+    5,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    21,
+    "TIME"
+   ],
+   [
+    26,
+    36,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tab orally 3 times a day for 7 days",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    18,
+    31,
+    "FREQ"
+   ],
+   [
+    32,
+    42,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take by mouth 3 tablts once a day after dinner",
+  "entities": [
+   [
+    14,
+    22,
+    "QTY"
+   ],
+   [
+    23,
+    33,
+    "FREQ"
+   ],
+   [
+    34,
+    46,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 tablets every evening",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    28,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth 1 tablet every morning and at midday",
+  "entities": [
+   [
+    14,
+    22,
+    "QTY"
+   ],
+   [
+    23,
+    36,
+    "TIME"
+   ],
+   [
+    41,
+    50,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 3 tablets PO in the morning and in the evening",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    18,
+    32,
+    "TIME"
+   ],
+   [
+    37,
+    51,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take one capsule at lunchtime for 3 weeks",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    29,
+    "TIME"
+   ],
+   [
+    30,
+    41,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": 21
+  }
+ },
+ {
+  "text": "three tablets at midday and at bedtime before breakfast for one week",
+  "entities": [
+   [
+    0,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    23,
+    "TIME"
+   ],
+   [
+    28,
+    38,
+    "TIME"
+   ],
+   [
+    39,
+    55,
+    "MEAL"
+   ],
+   [
+    56,
+    68,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": "before",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take half tablet at bedtime",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    27,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 1 tablet orally every morning",
+  "entities": [
+   [
+    4,
+    12,
+    "QTY"
+   ],
+   [
+    20,
+    33,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 2 iplls every evening and before bed with food",
+  "entities": [
+   [
+    10,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    31,
+    "TIME"
+   ],
+   [
+    36,
+    46,
+    "TIME"
+   ],
+   [
+    47,
+    56,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use three tabets once daily before meals",
+  "entities": [
+   [
+    4,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    27,
+    "FREQ"
+   ],
+   [
+    28,
+    40,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take half tablet by mouth every 6 hours x 10 days",
+  "entities": [
+   [
+    10,
+    21,
+    "QTY"
+   ],
+   [
+    31,
+    44,
+    "FREQ"
+   ],
+   [
+    45,
+    54,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "TAKE 3 tblets once daily every evening for 2 weeks",
+  "entities": [
+   [
+    5,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    24,
+    "FREQ"
+   ],
+   [
+    25,
+    38,
+    "TIME"
+   ],
+   [
+    39,
+    50,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Swallow 2 iplls orally every day with dinner",
+  "entities": [
+   [
+    8,
+    15,
+    "QTY"
+   ],
+   [
+    23,
+    32,
+    "FREQ"
+   ],
+   [
+    33,
+    44,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 1/2 tablet at noon and every evening",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    23,
+    "TIME"
+   ],
+   [
+    28,
+    41,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "USE 3 TABS ONCE A DAY EVERY EVENING",
+  "entities": [
+   [
+    4,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    21,
+    "FREQ"
+   ],
+   [
+    22,
+    35,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth two capsules at midday",
+  "entities": [
+   [
+    14,
+    26,
+    "QTY"
+   ],
+   [
+    27,
+    36,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 1 tablet once daily at noon before food x 7 days",
+  "entities": [
+   [
+    4,
+    12,
+    "QTY"
+   ],
+   [
+    13,
+    23,
+    "FREQ"
+   ],
+   [
+    24,
+    31,
+    "TIME"
+   ],
+   [
+    32,
+    43,
+    "MEAL"
+   ],
+   [
+    44,
+    52,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon"
+   ],
+   "meal": "before",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take half a tablet twice a day",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    30,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 capsule q12h with food",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    19,
+    "FREQ"
+   ],
+   [
+    20,
+    29,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take one capsule BID",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    20,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "3 tabs every day x 10 days",
+  "entities": [
+   [
+    0,
+    6,
+    "QTY"
+   ],
+   [
+    7,
+    16,
+    "FREQ"
+   ],
+   [
+    17,
+    26,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Sig: take half tablet by mouth q6h",
+  "entities": [
+   [
+    10,
+    21,
+    "QTY"
+   ],
+   [
+    31,
+    34,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take two capsules every day in the evening",
+  "entities": [
+   [
+    5,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    27,
+    "FREQ"
+   ],
+   [
+    28,
+    42,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 cap twice a day",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    22,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 1/2 tabelt once a day at noon for 10 days",
+  "entities": [
+   [
+    8,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    29,
+    "FREQ"
+   ],
+   [
+    30,
+    37,
+    "TIME"
+   ],
+   [
+    38,
+    49,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "TAKE 2 tabs QD x 14 days",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    14,
+    "FREQ"
+   ],
+   [
+    15,
+    24,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "TAKE TWO TABLETS THREE TIMES DAILY FOR 7 DAYS",
+  "entities": [
+   [
+    5,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    34,
+    "FREQ"
+   ],
+   [
+    35,
+    45,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Swallow two tablets four times daily",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    36,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take two capsules by mouth q6h with meals for 1 week",
+  "entities": [
+   [
+    5,
+    17,
+    "QTY"
+   ],
+   [
+    27,
+    30,
+    "FREQ"
+   ],
+   [
+    31,
+    41,
+    "MEAL"
+   ],
+   [
+    42,
+    52,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "two tablets by mouth before bed x 14 days",
+  "entities": [
+   [
+    0,
+    11,
+    "QTY"
+   ],
+   [
+    21,
+    31,
+    "TIME"
+   ],
+   [
+    32,
+    41,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "TAKE 3 tablets by mouth three times daily after food",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    24,
+    41,
+    "FREQ"
+   ],
+   [
+    42,
+    52,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE BY MOUTH 2 TABLETS ONCE A ADY",
+  "entities": [
+   [
+    14,
+    23,
+    "QTY"
+   ],
+   [
+    24,
+    34,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth 1 capsule once a day in the morning for 1 week",
+  "entities": [
+   [
+    14,
+    23,
+    "QTY"
+   ],
+   [
+    24,
+    34,
+    "FREQ"
+   ],
+   [
+    35,
+    49,
+    "TIME"
+   ],
+   [
+    50,
+    60,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "TAKE 3 tablets at noon on an empty stomach",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    22,
+    "TIME"
+   ],
+   [
+    23,
+    42,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth three tablets 3 times a day for 14 days",
+  "entities": [
+   [
+    14,
+    27,
+    "QTY"
+   ],
+   [
+    28,
+    41,
+    "FREQ"
+   ],
+   [
+    42,
+    53,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take half a tablet every 8 hours with dinner",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    32,
+    "FREQ"
+   ],
+   [
+    33,
+    44,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half a tablet orally q6h",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    26,
+    29,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1/2 tablet twice daily on an empty stomach",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    27,
+    "FREQ"
+   ],
+   [
+    28,
+    47,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 1 capsule every 12 hours",
+  "entities": [
+   [
+    4,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    28,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 capsules by mouth in the morning",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    25,
+    39,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 3 tabs at midday with breakafst x 10 days",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    21,
+    "TIME"
+   ],
+   [
+    22,
+    36,
+    "MEAL"
+   ],
+   [
+    37,
+    46,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon"
+   ],
+   "meal": "with",
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "TAKE 3 tablets every evening and every night on an empty stomach for 14 days",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    28,
+    "TIME"
+   ],
+   [
+    33,
+    44,
+    "TIME"
+   ],
+   [
+    45,
+    64,
+    "MEAL"
+   ],
+   [
+    65,
+    76,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": "before",
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Sig: take 3 tabs orally q8h",
+  "entities": [
+   [
+    10,
+    16,
+    "QTY"
+   ],
+   [
+    24,
+    27,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 3 tablets at noon and in the evening",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    22,
+    "TIME"
+   ],
+   [
+    27,
+    41,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take a tablet at midday for two weeks",
+  "entities": [
+   [
+    5,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    23,
+    "TIME"
+   ],
+   [
+    24,
+    37,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take by mouth 1 cap orally 4 times a day",
+  "entities": [
+   [
+    14,
+    19,
+    "QTY"
+   ],
+   [
+    27,
+    40,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 2 capsules QID",
+  "entities": [
+   [
+    10,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    24,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take two capsules in the eveing",
+  "entities": [
+   [
+    5,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    31,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take half a tablet orally q6h",
+  "entities": [
+   [
+    10,
+    23,
+    "QTY"
+   ],
+   [
+    31,
+    34,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE one tablet daily every night x 5 days atfer dinner",
+  "entities": [
+   [
+    5,
+    15,
+    "QTY"
+   ],
+   [
+    16,
+    21,
+    "FREQ"
+   ],
+   [
+    22,
+    33,
+    "TIME"
+   ],
+   [
+    34,
+    42,
+    "DUR"
+   ],
+   [
+    43,
+    55,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": "after",
+   "duration_days": 5
+  }
+ },
+ {
+  "text": "Take three tablets at noon and at night",
+  "entities": [
+   [
+    5,
+    18,
+    "QTY"
+   ],
+   [
+    19,
+    26,
+    "TIME"
+   ],
+   [
+    31,
+    39,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "half tablet at lunchtime",
+  "entities": [
+   [
+    0,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    24,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 2 capsules at lunchtime and QHS",
+  "entities": [
+   [
+    10,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    33,
+    "TIME"
+   ],
+   [
+    38,
+    41,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "noon",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take by mouth one tablet orally QID x 5 days",
+  "entities": [
+   [
+    14,
+    24,
+    "QTY"
+   ],
+   [
+    32,
+    35,
+    "FREQ"
+   ],
+   [
+    36,
+    44,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 5
+  }
+ },
+ {
+  "text": "TAKE 3 tabs BID for 10 days",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    15,
+    "FREQ"
+   ],
+   [
+    16,
+    27,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Swallow one capsule by mouth daily every night",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    29,
+    34,
+    "FREQ"
+   ],
+   [
+    35,
+    46,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 2 tabs every morning",
+  "entities": [
+   [
+    10,
+    16,
+    "QTY"
+   ],
+   [
+    17,
+    30,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 1 pill each morning for 3 days after food",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    24,
+    "TIME"
+   ],
+   [
+    25,
+    35,
+    "DUR"
+   ],
+   [
+    36,
+    46,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": "after",
+   "duration_days": 3
+  }
+ },
+ {
+  "text": "Take 3 tabs 4 times a day for 2 weeks",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    25,
+    "FREQ"
+   ],
+   [
+    26,
+    37,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Use half a tablet by mouth every 8 hours",
+  "entities": [
+   [
+    4,
+    17,
+    "QTY"
+   ],
+   [
+    27,
+    40,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take half tablet QD at noon",
+  "entities": [
+   [
+    10,
+    21,
+    "QTY"
+   ],
+   [
+    22,
+    24,
+    "FREQ"
+   ],
+   [
+    25,
+    32,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 pill BID for 3 days",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    12,
+    15,
+    "FREQ"
+   ],
+   [
+    16,
+    26,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 3
+  }
+ },
+ {
+  "text": "Use 2 tabs every 8 hours",
+  "entities": [
+   [
+    4,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    24,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 2 tablets by mouth once daily in the evening",
+  "entities": [
+   [
+    10,
+    19,
+    "QTY"
+   ],
+   [
+    29,
+    39,
+    "FREQ"
+   ],
+   [
+    40,
+    54,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow to capsules every morning and at night",
+  "entities": [
+   [
+    8,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    33,
+    "TIME"
+   ],
+   [
+    38,
+    46,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use 2 capsules 4 times a day",
+  "entities": [
+   [
+    4,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    28,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE 3 tablets in the evening",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    29,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "TAKE a tablet QID before food",
+  "entities": [
+   [
+    5,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    17,
+    "FREQ"
+   ],
+   [
+    18,
+    29,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take a tablet two times a day",
+  "entities": [
+   [
+    5,
+    13,
+    "QTY"
+   ],
+   [
+    14,
+    29,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 3 tablets once a day at night for 2 weeks",
+  "entities": [
+   [
+    10,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    30,
+    "FREQ"
+   ],
+   [
+    31,
+    39,
+    "TIME"
+   ],
+   [
+    40,
+    51,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "1/2 TABLET 3 TIMES A DAY",
+  "entities": [
+   [
+    0,
+    10,
+    "QTY"
+   ],
+   [
+    11,
+    24,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 2 tablets in the evening and every night with meals",
+  "entities": [
+   [
+    8,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    32,
+    "TIME"
+   ],
+   [
+    37,
+    48,
+    "TIME"
+   ],
+   [
+    49,
+    59,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 tablets two times a day x 3 days before food",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    30,
+    "FREQ"
+   ],
+   [
+    31,
+    39,
+    "DUR"
+   ],
+   [
+    40,
+    51,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "before",
+   "duration_days": 3
+  }
+ },
+ {
+  "text": "Take by mouth half tablet BID",
+  "entities": [
+   [
+    14,
+    25,
+    "QTY"
+   ],
+   [
+    26,
+    29,
+    "FREQ"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow two capsules in the evening and before bed x 14 days",
+  "entities": [
+   [
+    8,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    35,
+    "TIME"
+   ],
+   [
+    40,
+    50,
+    "TIME"
+   ],
+   [
+    51,
+    60,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take by mouth 1 cap daily every morning with meals",
+  "entities": [
+   [
+    14,
+    19,
+    "QTY"
+   ],
+   [
+    20,
+    25,
+    "FREQ"
+   ],
+   [
+    26,
+    39,
+    "TIME"
+   ],
+   [
+    40,
+    50,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Sig: take 1/2 tablet BID after food x 10 days",
+  "entities": [
+   [
+    10,
+    20,
+    "QTY"
+   ],
+   [
+    21,
+    24,
+    "FREQ"
+   ],
+   [
+    25,
+    35,
+    "MEAL"
+   ],
+   [
+    36,
+    45,
+    "DUR"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Take 2 tablets every day each morning",
+  "entities": [
+   [
+    5,
+    14,
+    "QTY"
+   ],
+   [
+    15,
+    24,
+    "FREQ"
+   ],
+   [
+    25,
+    37,
+    "TIME"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 3 tabs orally in the morning and every night after food",
+  "entities": [
+   [
+    5,
+    11,
+    "QTY"
+   ],
+   [
+    19,
+    33,
+    "TIME"
+   ],
+   [
+    38,
+    49,
+    "TIME"
+   ],
+   [
+    50,
+    60,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "bedtime"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 3 tablets 4 times a day after food",
+  "entities": [
+   [
+    8,
+    17,
+    "QTY"
+   ],
+   [
+    18,
+    31,
+    "FREQ"
+   ],
+   [
+    32,
+    42,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 cap by mouth q6h with food",
+  "entities": [
+   [
+    5,
+    10,
+    "QTY"
+   ],
+   [
+    20,
+    23,
+    "FREQ"
+   ],
+   [
+    24,
+    33,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Use half tablet by mouth at midday and every eveinng after meals",
+  "entities": [
+   [
+    4,
+    15,
+    "QTY"
+   ],
+   [
+    25,
+    34,
+    "TIME"
+   ],
+   [
+    39,
+    52,
+    "TIME"
+   ],
+   [
+    53,
+    64,
+    "MEAL"
+   ]
+  ],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "noon",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ }
+]

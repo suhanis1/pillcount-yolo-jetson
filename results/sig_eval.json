@@ -1,0 +1,48 @@
+{
+  "entity_scores_synthetic_test": {
+    "ents_p": 1.0,
+    "ents_r": 1.0,
+    "ents_f": 1.0
+  },
+  "entity_f1_per_type": {
+    "QTY": 1.0,
+    "FREQ": 1.0,
+    "TIME": 1.0,
+    "MEAL": 1.0,
+    "DUR": 1.0
+  },
+  "synthetic_test_n": 300,
+  "hand_test_n": 28,
+  "synthetic_test": {
+    "rule": {
+      "dose_qty": 100.0,
+      "slots": 94.0,
+      "meal": 97.0,
+      "duration_days": 100.0,
+      "exact": 91.0
+    },
+    "ner": {
+      "dose_qty": 100.0,
+      "slots": 99.7,
+      "meal": 100.0,
+      "duration_days": 100.0,
+      "exact": 99.7
+    }
+  },
+  "hand_test": {
+    "rule": {
+      "dose_qty": 100.0,
+      "slots": 92.9,
+      "meal": 96.4,
+      "duration_days": 100.0,
+      "exact": 89.3
+    },
+    "ner": {
+      "dose_qty": 100.0,
+      "slots": 96.4,
+      "meal": 100.0,
+      "duration_days": 100.0,
+      "exact": 96.4
+    }
+  }
+}

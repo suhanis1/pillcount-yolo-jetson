@@ -6,3 +6,4 @@ pandas
 roboflow
 streamlit
 pytest
+spacy>=3.7

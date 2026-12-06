@@ -1,0 +1,364 @@
+[
+ {
+  "text": "Take 1 tablet twice daily after meals",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 tablets by mouth three times a day",
+  "entities": [],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take one capsule every morning",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "1 tab PO BID",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet at bedtime for 7 days",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take 2 tabs QID with food",
+  "entities": [],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take half a tablet once daily",
+  "entities": [],
+  "gold": {
+   "dose_qty": 0.5,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet every 12 hours for 5 days",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 5
+  }
+ },
+ {
+  "text": "Take one tablet in the morning and one at bedtime",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 pill every 8 hours",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 3 tablets daily before breakfast",
+  "entities": [],
+  "gold": {
+   "dose_qty": 3,
+   "slots": [
+    "morning"
+   ],
+   "meal": "before",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet once a day at night",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 capsules twice a day for 2 weeks",
+  "entities": [],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take 1 tablet q6h",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening",
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take one tablet TID after food",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet in the evening with dinner",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Swallow 1 tablet twice daily for 10 days",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 10
+  }
+ },
+ {
+  "text": "Take 2 tablets at noon",
+  "entities": [],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "noon"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "1 capsule three times daily with meals for 1 week",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take a tablet daily",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet twice daily x 14 days",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 14
+  }
+ },
+ {
+  "text": "Take two tablets at bedtime",
+  "entities": [],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet by mouth every morning and every evening",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tab BID for a week",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": null,
+   "duration_days": 7
+  }
+ },
+ {
+  "text": "Take 1 tablet twise daily after meals",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "evening"
+   ],
+   "meal": "after",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 2 tabelts at bedtime",
+  "entities": [],
+  "gold": {
+   "dose_qty": 2,
+   "slots": [
+    "bedtime"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 capsule three times a day wiht food",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "meal": "with",
+   "duration_days": null
+  }
+ },
+ {
+  "text": "Take 1 tablet in the mroning",
+  "entities": [],
+  "gold": {
+   "dose_qty": 1,
+   "slots": [
+    "morning"
+   ],
+   "meal": null,
+   "duration_days": null
+  }
+ }
+]
