@@ -140,3 +140,13 @@ I trained the NER model on my MacBook (`python3 backend/train_sig_ner.py`). On t
 ### Limitations
 
 This is a course prototype, not a clinical tool. It handles English sig formats only. "As needed" (PRN) and tapering schedules are not supported, and it does not identify specific drugs.
+
+### Project 2 frontend
+
+`frontend/app_rx.py` is the Streamlit page for Rule 4. I run it on my MacBook:
+
+    source .venv-rx/bin/activate
+    pip install streamlit ultralytics pandas pillow
+    streamlit run frontend/app_rx.py
+
+I choose or type a prescription instruction, pick the time of day, and give the pill count by uploading a tray photo, taking a camera snapshot, or entering the count by hand. The page shows the parsed schedule (dose, times per day, meal timing, duration), the pills expected for the chosen time of day, and a pass or fail result for Rule 4. The sidebar switches between the rule-based parser and the spaCy NER model. Checks can be added to a history table and downloaded as a CSV. Screenshots are in `outputs/frontend_screenshots/` (`rx_dose_check_1.png`, `rx_dose_check_2.png`), and the two test photos are `sample_images/test1.jpg` and `sample_images/test2.jpg`.
