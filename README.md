@@ -131,9 +131,9 @@ Start the container from the Project 1 section, then:
     source scripts/setup_rx.sh
     python3 backend/sig_parser.py "Take 2 tabs PO BID for 7 days" --method rule
     python3 backend/run_dose_check.py --sig "Take 1 tablet twice daily after meals" \
-        --slot morning --image outputs/webcam_test.jpg --weights models/best.pt --method rule
+        --slot morning --image sample_images/test2.jpg --weights models/best.pt --method rule
 
-On `outputs/webcam_test.jpg` the detector found 2 pills where the morning dose expects 1, so Rule 4 returns "FAIL: 2 pill(s) detected, 1 expected for morning (1 too many)". The annotated image is `results/annotated_webcam_test.jpg`.
+`outputs/webcam_test.jpg` is a test frame from the Jetson webcam and does not contain any pills, so on the Jetson I used it only to check that the whole pipeline runs (container, GPU, webcam, detector and Rule 4). The detector still returned two false detections on it, so this frame checks that the pipeline runs, not that counting is accurate. For counting accuracy I use the tray photos in `sample_images/`.
 
 I trained the NER model on my MacBook (`python3 backend/train_sig_ner.py`). On the Jetson it parses correctly with `sig_parser.py --method ner`, but running it together with the detector crashes in spaCy's ARM math library, so I use `--method rule` there. On the MacBook both methods work, for example `python3 backend/run_dose_check.py --sig "Take 1 tablet BID" --slot morning --count 1 --method ner`.
 
@@ -149,4 +149,15 @@ This is a course prototype, not a clinical tool. It handles English sig formats 
     pip install streamlit ultralytics pandas pillow
     streamlit run frontend/app_rx.py
 
-I choose or type a prescription instruction, pick the time of day, and give the pill count by uploading a tray photo, taking a camera snapshot, or entering the count by hand. The page shows the parsed schedule (dose, times per day, meal timing, duration), the pills expected for the chosen time of day, and a pass or fail result for Rule 4. The sidebar switches between the rule-based parser and the spaCy NER model. Checks can be added to a history table and downloaded as a CSV. Screenshots are in `outputs/frontend_screenshots/` (the Project 2 page screenshots are the ones dated 2026-12-08), and the two test photos are `sample_images/test1.jpg` and `sample_images/test2.jpg`.
+I choose or type a prescription instruction, pick the time of day, and give the pill count by uploading a tray photo, taking a camera snapshot, or entering the count by hand. The page shows the parsed schedule (dose, times per day, meal timing, duration), the pills expected for the chosen time of day, and a pass or fail result for Rule 4. The sidebar switches between the rule-based parser and the spaCy NER model. Checks can be added to a history table and downloaded as a CSV. Screenshots are in `outputs/frontend_screenshots/` (the Project 2 page screenshots are the ones dated December 2026), and the two test photos are `sample_images/test1.jpg` and `sample_images/test2.jpg`.
+
+### Photo-mode screenshots
+![Photo mode: Rule 4 pass](outputs/frontend_screenshots/rx_photo_pass.png)
+![Photo mode: Rule 4 fail](outputs/frontend_screenshots/rx_photo_fail.png)
+
+### Jetson run (rule-based parser)
+The following output is from the Jetson container, running `backend/run_dose_check.py` with `--method rule` on `sample_images/test2.jpg` (rule parser + YOLO + Rule 4 end to end).
+
+![Jetson run: rule parser + YOLO + Rule 4](outputs/frontend_screenshots/jetson_run_rule4.png)
+
+On the Jetson the script prints its complete result and then the process aborts with a memory error on exit (`corrupted size vs. prev_size`). The result is complete, but the exit is not clean. This is a known limitation, along with the NER crash described above.

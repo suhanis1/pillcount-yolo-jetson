@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -116,7 +116,7 @@ with right:
             st.error(f"Model weights not found at {WEIGHTS}. Use Manual count instead.")
         else:
             try:
-                img = Image.open(f).convert("RGB")
+                img = ImageOps.exif_transpose(Image.open(f)).convert("RGB")   # respect phone rotation
                 counted, unsure = detect(img, conf)
                 count, unsure_n = len(counted), len(unsure)
                 for _, _, name in counted:
