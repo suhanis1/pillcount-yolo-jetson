@@ -149,7 +149,7 @@ This is a course prototype, not a clinical tool. It handles English sig formats 
     pip install streamlit ultralytics pandas pillow
     streamlit run frontend/app_rx.py
 
-I choose or type a prescription instruction, pick the time of day, and give the pill count by uploading a tray photo, taking a camera snapshot, or entering the count by hand. The page shows the parsed schedule (dose, times per day, meal timing, duration), the pills expected for the chosen time of day, and a pass or fail result for Rule 4. The sidebar switches between the rule-based parser and the spaCy NER model. Checks can be added to a history table and downloaded as a CSV. Screenshots are in `outputs/frontend_screenshots/` (the Project 2 page screenshots are the ones dated December 2026), and the two test photos are `sample_images/test1.jpg` and `sample_images/test2.jpg`.
+I choose or type a prescription instruction, pick the time of day, and give the pill count by uploading a tray photo, taking a camera snapshot, or entering the count by hand. The page shows the parsed schedule (dose, times per day, meal timing, duration), the pills expected for the chosen time of day, and a pass or fail result for Rule 4. The sidebar switches between the rule-based parser and the spaCy NER model. Checks can be added to a history table and downloaded as a CSV. Screenshots are in `outputs/frontend_screenshots/` (the Project 2 page screenshots are the ones dated December 2026, plus `rx_photo_pass.png`, `rx_photo_fail.png` and `jetson_run_rule4.png`), and the two test photos are `sample_images/test1.jpg` and `sample_images/test2.jpg`.
 
 ### Photo-mode screenshots
 ![Photo mode: Rule 4 pass](outputs/frontend_screenshots/rx_photo_pass.png)
